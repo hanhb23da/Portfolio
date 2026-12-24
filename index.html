@@ -1,0 +1,914 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HanJoy — 2026 Digital Arts Portfolio | Huỳnh Bảo Hân</title>
+  <meta name="description" content="2026 Graphic Design & Digital Arts Portfolio of Huỳnh Bảo Hân (HanJoy) — Branding, Packaging, and Social Media Design.">
+  <meta name="theme-color" content="#EFEBE2">
+  <link rel="icon" type="image/png" href="assets/star-yellow.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Long+Cang&family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Subtle scroll progress ribbon -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Tactile paper grain overlay -->
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <!-- Floating sticker navigation -->
+  <header class="site-nav" id="siteNav">
+    <nav class="nav-pill" aria-label="Primary navigation">
+      <a href="#top" class="nav-brand" aria-label="HanJoy Home">
+        <span class="nav-brand-script">HanJoy</span>
+        <span class="nav-brand-dot" aria-hidden="true"></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about" data-i18n="nav_about">About</a></li>
+        <li><a href="#work" data-i18n="nav_work">Work</a></li>
+        <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+      </ul>
+      <button type="button" class="lang-toggle" id="langToggle" aria-label="Switch language between English and Vietnamese">
+        <span class="lang-opt is-active" data-lang="en">EN</span>
+        <span class="lang-opt" data-lang="vi">VI</span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============================================================
+         SECTION 1: HERO COVER (Page 1)
+         ============================================================ -->
+    <section class="hero" id="top">
+      <div class="hero-stage">
+        <span class="hero-year marker-font" aria-hidden="true">2026</span>
+
+        <h1 class="hero-title-wrap">
+          <span class="sr-only">2026 Portfolio — HanJoy (Huỳnh Bảo Hân)</span>
+          <img
+            src="assets/hero-portfolio.png"
+            alt="Hand-drawn green crayon PORTFOLIO lettering with blue and orange stars and spirals"
+            class="hero-artwork"
+            width="2170"
+            height="1335"
+            decoding="async"
+          >
+        </h1>
+
+        <span class="hero-signature marker-font" aria-hidden="true">HanJoy</span>
+      </div>
+
+      <div class="hero-bottom">
+        <ul class="hero-disciplines" aria-label="Design disciplines">
+          <li data-i18n="disc_packaging">PACKAGING</li>
+          <li class="disc-dot disc-dot--blue" aria-hidden="true"></li>
+          <li data-i18n="disc_branding">BRANDING</li>
+          <li class="disc-dot disc-dot--pink" aria-hidden="true"></li>
+          <li data-i18n="disc_social">SOCIAL MEDIA</li>
+        </ul>
+
+        <a href="#about" class="scroll-cue" aria-label="Scroll to About Me">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 5v14"></path>
+            <path d="m6 13 6 6 6-6"></path>
+          </svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 2: ABOUT ME (Page 2)
+         ============================================================ -->
+    <section class="about" id="about">
+      <img src="assets/star-blue.png" alt="" class="doodle doodle-about-star float-slow" aria-hidden="true">
+
+      <div class="container about-container">
+        <div class="about-header reveal">
+          <h2 class="sr-only">About Me — Hi, I'm Joy!</h2>
+          <img src="assets/title-about-me.png" alt="ABOUT ME" class="title-about-img">
+          <span class="about-greeting marker-font" data-i18n="about_greeting">Hi, I’m Joy!</span>
+        </div>
+
+        <div class="about-grid">
+          <!-- Left: Torn-paper scrapbook portrait -->
+          <div class="about-portrait-col reveal">
+            <div class="portrait-frame">
+              <img
+                src="assets/portrait-hanjoy.png"
+                alt="Huỳnh Bảo Hân (Joy) framed in torn paper with neon green loop and orange crayon spiral"
+                class="portrait-img"
+                width="974"
+                height="1485"
+                loading="lazy"
+              >
+            </div>
+          </div>
+
+          <!-- Right: Bio + Experience + Education & Skills cards -->
+          <div class="about-info-col">
+            <div class="about-bio reveal">
+              <p data-i18n="about_p1">
+                My name is <strong>Huỳnh Bảo Hân</strong>. I’m a Digital Arts student with a passion for graphic design and visual creativity. I’m particularly interested in Branding, Packaging, and Social Media Design.
+              </p>
+              <p data-i18n="about_p2">
+                I love exploring vibrant colors, modern aesthetics, and creative visual expressions. To me, design is more than just communicating a message; it’s a way to express personality, emotions, and unique perspectives through every creation.
+              </p>
+            </div>
+
+            <div class="about-cards">
+              <!-- Experience card -->
+              <article class="paper-card reveal" style="--delay: 80ms;">
+                <h3 class="sr-only">Experience</h3>
+                <img src="assets/title-experience.png" alt="EXPERIENCE" class="card-crayon-title card-crayon-title--exp">
+                <ul class="timeline-list">
+                  <li>
+                    <span class="timeline-date">2025 – NOW</span>
+                    <strong class="timeline-org">BOCONGANH COSMETICS</strong>
+                    <span class="timeline-role" data-i18n="exp_1_role">Content Creator</span>
+                  </li>
+                  <li>
+                    <span class="timeline-date">2023 – NOW</span>
+                    <strong class="timeline-org">TAN AN CHURCH</strong>
+                    <span class="timeline-role" data-i18n="exp_2_role">Graphic Designer / Leader Media</span>
+                  </li>
+                  <li>
+                    <span class="timeline-date">2024</span>
+                    <strong class="timeline-org">FALLCAMP “NÊN MỘT TRONG CHA”</strong>
+                    <span class="timeline-role timeline-role--award" data-i18n="exp_3_role">First Prize – Logo Design</span>
+                  </li>
+                </ul>
+              </article>
+
+              <!-- Education & Skills card -->
+              <article class="paper-card reveal" style="--delay: 160ms;">
+                <h3 class="sr-only">Education and Skills</h3>
+                <img src="assets/title-education.png" alt="EDUCATION" class="card-crayon-title card-crayon-title--edu">
+                <div class="edu-block">
+                  <span class="timeline-date timeline-date--pink">2023 – ON GOING</span>
+                  <strong class="timeline-org timeline-org--pink">VIETNAM - KOREA UNIVERSITY OF INFORMATION &amp; COMMUNICATION TECHNOLOGY (VKU)</strong>
+                  <span class="timeline-role" data-i18n="edu_major">Information Technology | Digital Arts</span>
+                </div>
+
+                <div class="skills-block">
+                  <img src="assets/title-skills.png" alt="SKILLS" class="card-crayon-title card-crayon-title--skills">
+                  <ul class="skills-icons" aria-label="Software skills">
+                    <li class="skill-badge" data-tooltip="Adobe Photoshop" tabindex="0">
+                      <img src="assets/skill-ps.png" alt="Adobe Photoshop" loading="lazy">
+                    </li>
+                    <li class="skill-badge" data-tooltip="Adobe Illustrator" tabindex="0">
+                      <img src="assets/skill-ai.png" alt="Adobe Illustrator" loading="lazy">
+                    </li>
+                    <li class="skill-badge skill-badge--capcut" data-tooltip="CapCut" tabindex="0">
+                      <img src="assets/skill-capcut.png" alt="CapCut" loading="lazy">
+                    </li>
+                    <li class="skill-badge" data-tooltip="Adobe InDesign" tabindex="0">
+                      <img src="assets/skill-id.png" alt="Adobe InDesign" loading="lazy">
+                    </li>
+                  </ul>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <img src="assets/doodle-pink-squiggle.png" alt="" class="doodle doodle-about-squiggle" aria-hidden="true">
+    </section>
+
+    <!-- Torn paper transition to Marigold -->
+    <div class="wave-divider wave-divider--to-yellow" aria-hidden="true">
+      <svg viewBox="0 0 1440 72" preserveAspectRatio="none">
+        <path d="M0,40 C120,12 240,66 360,36 C480,8 600,64 720,38 C840,14 960,68 1080,34 C1200,4 1320,58 1440,28 L1440,72 L0,72 Z" fill="#FFBD2A"></path>
+      </svg>
+    </div>
+
+    <!-- ============================================================
+         SECTION 3: TABLE OF CONTENTS / SELECTED WORKS (Page 3)
+         ============================================================ -->
+    <section class="toc" id="work">
+      <img src="assets/doodle-white-spiral-l.png" alt="" class="doodle doodle-toc-spiral-l float-slow" aria-hidden="true">
+      <img src="assets/doodle-white-spiral-r.png" alt="" class="doodle doodle-toc-spiral-r float-slow-reverse" aria-hidden="true">
+
+      <div class="container toc-container">
+        <div class="toc-heading reveal">
+          <h2 class="sr-only">Table of Contents — Selected Works</h2>
+          <img src="assets/title-toc.png" alt="TABLE OF CONTENTS" class="title-toc-img">
+        </div>
+
+        <ol class="toc-list">
+          <li class="reveal" style="--delay: 60ms;">
+            <a href="#peakquest" class="toc-item">
+              <span class="toc-star">
+                <img src="assets/star-coral.png" alt="" aria-hidden="true">
+                <span class="toc-num marker-font">01</span>
+              </span>
+              <span class="toc-text">
+                <strong data-i18n="toc_01_cat">LOGO</strong>
+                <span data-i18n="toc_01_sub">Logo Of Travel Agency – PEAKQUEST</span>
+              </span>
+              <span class="toc-thumb">
+                <img src="assets/peakquest-cap.jpg" alt="" loading="lazy" aria-hidden="true">
+              </span>
+              <span class="toc-arrow" aria-hidden="true">→</span>
+            </a>
+          </li>
+
+          <li class="reveal" style="--delay: 130ms;">
+            <a href="#pawpal" class="toc-item">
+              <span class="toc-star">
+                <img src="assets/star-coral.png" alt="" aria-hidden="true">
+                <span class="toc-num marker-font">02</span>
+              </span>
+              <span class="toc-text">
+                <strong data-i18n="toc_02_cat">PACKAGING DESIGN</strong>
+                <span data-i18n="toc_02_sub">Pet Food – PAWPAL</span>
+              </span>
+              <span class="toc-thumb">
+                <img src="assets/pawpal-display.jpg" alt="" loading="lazy" aria-hidden="true">
+              </span>
+              <span class="toc-arrow" aria-hidden="true">→</span>
+            </a>
+          </li>
+
+          <li class="reveal" style="--delay: 200ms;">
+            <a href="#fallcamp" class="toc-item">
+              <span class="toc-star">
+                <img src="assets/star-coral.png" alt="" aria-hidden="true">
+                <span class="toc-num marker-font">03</span>
+              </span>
+              <span class="toc-text">
+                <strong data-i18n="toc_03_cat">BRAND IDENTITY</strong>
+                <span data-i18n="toc_03_sub">Fallcamp – NÊN MỘT TRONG CHA</span>
+              </span>
+              <span class="toc-thumb">
+                <img src="assets/fallcamp-backdrop.png" alt="" loading="lazy" aria-hidden="true">
+              </span>
+              <span class="toc-arrow" aria-hidden="true">→</span>
+            </a>
+          </li>
+
+          <li class="reveal" style="--delay: 270ms;">
+            <a href="#pixelz" class="toc-item">
+              <span class="toc-star">
+                <img src="assets/star-coral.png" alt="" aria-hidden="true">
+                <span class="toc-num marker-font">04</span>
+              </span>
+              <span class="toc-text">
+                <strong data-i18n="toc_04_cat">BRAND IDENTITY</strong>
+                <span data-i18n="toc_04_sub">Pixelz Company – PIXELZ</span>
+              </span>
+              <span class="toc-thumb">
+                <img src="assets/pixelz-city-lightbox.jpg" alt="" loading="lazy" aria-hidden="true">
+              </span>
+              <span class="toc-arrow" aria-hidden="true">→</span>
+            </a>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         PROJECT 01: PEAKQUEST (Pages 4–5)
+         ============================================================ -->
+    <article class="project project--peakquest" id="peakquest">
+      <!-- Forest Hero Banner (Page 4 Top) -->
+      <div class="pq-hero">
+        <img src="assets/peakquest-forest.jpg" alt="" class="pq-hero-bg" loading="lazy" aria-hidden="true">
+        <div class="pq-hero-overlay" aria-hidden="true"></div>
+        <div class="pq-hero-content reveal">
+          <span class="project-pill project-pill--dark" data-i18n="p1_pill">01 · LOGO DESIGN</span>
+          <h2 class="sr-only">PEAKQUEST — Logo, Travel Agency</h2>
+          <img src="assets/peakquest-logo-white.png" alt="PEAKQUEST logo" class="pq-hero-logo" loading="lazy">
+          <p class="pq-hero-sub" data-i18n="p1_sub">Logo - Travel Agency</p>
+        </div>
+      </div>
+
+      <!-- Brief + Process (Page 4 Bottom) -->
+      <div class="project-body project-body--white">
+        <div class="container">
+          <div class="meta-grid reveal">
+            <div class="meta-block">
+              <h3 class="meta-heading meta-heading--forest" data-i18n="lbl_intro">INTRODUCTION</h3>
+              <p data-i18n="p1_intro">
+                PEAKQUEST is an adventure travel company specializing in trekking and outdoor experiences, inspiring people to explore nature, embrace challenges, and reach new heights.
+              </p>
+            </div>
+            <div class="meta-block">
+              <h3 class="meta-heading meta-heading--forest" data-i18n="lbl_brief">BRIEF</h3>
+              <p data-i18n="p1_brief">
+                A bold typographic logo featuring strong letterforms and sharp angular edges to express the brand’s adventurous, energetic, and daring spirit. The orange arrow symbolizes direction, exploration, and the journey towards new peaks.
+              </p>
+            </div>
+            <div class="meta-block meta-block--side">
+              <h3 class="meta-heading meta-heading--forest" data-i18n="lbl_role">ROLE</h3>
+              <ul class="role-list">
+                <li data-i18n="role_group">Group project</li>
+                <li data-i18n="role_student">Student project</li>
+              </ul>
+              <h4 class="palette-label" data-i18n="lbl_palette">PALETTE</h4>
+              <div class="swatch-row">
+                <button type="button" class="swatch" style="--sw: #02362B;" data-copy="#02362B" title="Copy #02362B"><span>#02362B</span></button>
+                <button type="button" class="swatch" style="--sw: #FF7800;" data-copy="#FF7800" title="Copy #FF7800"><span>#FF7800</span></button>
+                <button type="button" class="swatch swatch--light" style="--sw: #FFFFFF;" data-copy="#FFFFFF" title="Copy #FFFFFF"><span>#FFFFFF</span></button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3-Column Logo Construction Process -->
+          <div class="process-grid">
+            <figure class="process-card reveal" style="--delay: 40ms;">
+              <figcaption class="process-label process-label--forest" data-i18n="p1_sketch">SKETCH</figcaption>
+              <button type="button" class="lightbox-trigger process-img-box" data-group="peakquest" data-caption="PEAKQUEST — Initial Pencil Sketch">
+                <img src="assets/peakquest-sketch.png" alt="PEAKQUEST hand-drawn pencil sketch on sketchbook paper" loading="lazy">
+              </button>
+            </figure>
+
+            <figure class="process-card reveal" style="--delay: 110ms;">
+              <figcaption class="process-label process-label--forest" data-i18n="p1_grid">LOGO ON GRID</figcaption>
+              <button type="button" class="lightbox-trigger process-img-box process-img-box--clean" data-group="peakquest" data-caption="PEAKQUEST — Logo Construction Grid (13x × 11x)">
+                <img src="assets/peakquest-grid.png" alt="PEAKQUEST logo on proportion construction grid" loading="lazy">
+              </button>
+            </figure>
+
+            <figure class="process-card reveal" style="--delay: 180ms;">
+              <figcaption class="process-label process-label--forest" data-i18n="p1_color">COLOR</figcaption>
+              <button type="button" class="lightbox-trigger process-img-box process-img-box--clean" data-group="peakquest" data-caption="PEAKQUEST — Final Forest Green & Orange Logo">
+                <img src="assets/peakquest-logo-color.png" alt="PEAKQUEST final color logo in forest green and vibrant orange" loading="lazy">
+              </button>
+            </figure>
+          </div>
+        </div>
+      </div>
+
+      <!-- Deep Forest Green Mockup Showcase (Page 5) -->
+      <div class="pq-showcase">
+        <div class="container">
+          <div class="showcase-head reveal">
+            <span class="showcase-tag" data-i18n="lbl_apps">BRAND APPLICATIONS</span>
+            <p class="showcase-hint" data-i18n="lbl_zoom_hint">Click any mockup to inspect full size</p>
+          </div>
+
+          <div class="pq-bento">
+            <button type="button" class="lightbox-trigger mockup-card pq-bento--wide reveal" data-group="peakquest" data-caption="PEAKQUEST — Branded Envelopes">
+              <img src="assets/peakquest-envelopes.jpg" alt="PEAKQUEST envelope stationery mockup" loading="lazy">
+              <span class="mockup-cap">Envelopes</span>
+            </button>
+
+            <button type="button" class="lightbox-trigger mockup-card pq-bento--tall reveal" style="--delay: 70ms;" data-group="peakquest" data-caption="PEAKQUEST — Embroidered Adventure Cap">
+              <img src="assets/peakquest-cap.jpg" alt="PEAKQUEST forest green and beige baseball cap mockup" loading="lazy">
+              <span class="mockup-cap">Adventure Cap</span>
+            </button>
+
+            <button type="button" class="lightbox-trigger mockup-card reveal" style="--delay: 110ms;" data-group="peakquest" data-caption="PEAKQUEST — Business Cards (Front & Back)">
+              <img src="assets/peakquest-cards.jpg" alt="PEAKQUEST double-sided business cards mockup" loading="lazy">
+              <span class="mockup-cap">Business Cards</span>
+            </button>
+
+            <button type="button" class="lightbox-trigger mockup-card reveal" style="--delay: 150ms;" data-group="peakquest" data-caption="PEAKQUEST — Team Polo Uniform">
+              <img src="assets/peakquest-polo.jpg" alt="PEAKQUEST forest green polo shirt uniform mockup" loading="lazy">
+              <span class="mockup-cap">Polo Uniform</span>
+            </button>
+
+            <button type="button" class="lightbox-trigger mockup-card pq-bento--span reveal" style="--delay: 190ms;" data-group="peakquest" data-caption="PEAKQUEST — Staff ID Badges & Lanyard">
+              <img src="assets/peakquest-lanyard.jpg" alt="PEAKQUEST staff ID card and lanyard mockup for Tracy Nguyen" loading="lazy">
+              <span class="mockup-cap">ID Badges &amp; Lanyard</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- ============================================================
+         PROJECT 02: PAWPAL (Pages 6–7)
+         ============================================================ -->
+    <article class="project project--pawpal" id="pawpal">
+      <div class="project-body project-body--white pawpal-header-band">
+        <div class="container">
+          <div class="project-title-row reveal">
+            <span class="project-pill project-pill--blue" data-i18n="p2_pill">02 · PACKAGING DESIGN</span>
+            <h2 class="pawpal-display-title">PAWPAL</h2>
+            <p class="project-subtitle project-subtitle--blue" data-i18n="p2_sub">Packaging - Pet Food</p>
+          </div>
+
+          <div class="meta-grid reveal">
+            <div class="meta-block">
+              <h3 class="meta-heading meta-heading--blue" data-i18n="lbl_intro">INTRODUCTION</h3>
+              <p data-i18n="p2_intro">
+                PAWPAL is a pet food brand specializing in cat food, featuring eye-catching pastel colors and playful illustrations to create a cute, friendly, and approachable brand identity.
+              </p>
+            </div>
+            <div class="meta-block">
+              <h3 class="meta-heading meta-heading--blue" data-i18n="lbl_brief">BRIEF</h3>
+              <p data-i18n="p2_brief">
+                A soft and playful logo incorporating a cat paw into the letter “W” and whisker details to bring out its feline inspiration. Rounded, gentle letterforms create a friendly and lively visual identity.
+              </p>
+            </div>
+            <div class="meta-block meta-block--side">
+              <h3 class="meta-heading meta-heading--blue" data-i18n="lbl_role">ROLE</h3>
+              <ul class="role-list">
+                <li data-i18n="role_group">Group project</li>
+                <li data-i18n="role_student">Student project</li>
+              </ul>
+              <h4 class="palette-label" data-i18n="p2_flavors">FLAVOR COLORS</h4>
+              <div class="flavor-chips">
+                <span class="flavor-chip" style="--fc: #B5A8D5;">Cá hồi</span>
+                <span class="flavor-chip" style="--fc: #F2CB57;">Ức gà</span>
+                <span class="flavor-chip" style="--fc: #72BBE8;">Cá ngừ</span>
+                <span class="flavor-chip" style="--fc: #F2B5C7;">Thịt bò</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2-Column Logo Pair (Page 6 Bottom) -->
+          <div class="pawpal-logo-pair">
+            <button type="button" class="lightbox-trigger pawpal-logo-card pawpal-logo-card--blue reveal" data-group="pawpal" data-caption="PAWPAL — Primary White Logo on Sky Blue">
+              <img src="assets/pawpal-logo-blue.jpg" alt="PAWPAL white playful paw logo on pastel sky blue background" loading="lazy">
+            </button>
+
+            <button type="button" class="lightbox-trigger pawpal-logo-card pawpal-logo-card--white reveal" style="--delay: 90ms;" data-group="pawpal" data-caption="PAWPAL — Monochrome Black Logo Mark">
+              <img src="assets/pawpal-logo-black.png" alt="PAWPAL black silhouette logo mark on white background" loading="lazy">
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pastel Packaging Mockups Gallery (Page 7) -->
+      <div class="pawpal-showcase">
+        <div class="container">
+          <div class="showcase-head showcase-head--dark reveal">
+            <span class="showcase-tag showcase-tag--blue" data-i18n="p2_pack_tag">PACKAGING &amp; FLAVOR SYSTEM</span>
+            <p class="showcase-hint showcase-hint--dark" data-i18n="lbl_zoom_hint">Click any mockup to inspect full size</p>
+          </div>
+
+          <div class="pawpal-grid">
+            <button type="button" class="lightbox-trigger mockup-card mockup-card--soft pawpal-grid--hero reveal" data-group="pawpal" data-caption="PAWPAL — Retail Display Box & 4 Cat Food Flavors">
+              <img src="assets/pawpal-display.jpg" alt="PAWPAL retail counter display box with Cá hồi, Ức gà, Cá ngừ, and Thịt bò cans" loading="lazy">
+              <span class="mockup-cap">Display Box &amp; 4-Flavor Lineup</span>
+            </button>
+
+            <button type="button" class="lightbox-trigger mockup-card mockup-card--soft reveal" style="--delay: 80ms;" data-group="pawpal" data-caption="PAWPAL — 4-Can Combo Gift Box (Save 15%)">
+              <img src="assets/pawpal-giftbox.jpg" alt="PAWPAL 4-can combo gift box packaging mockup" loading="lazy">
+              <span class="mockup-cap">4-Can Combo Gift Box</span>
+            </button>
+
+            <button type="button" class="lightbox-trigger mockup-card mockup-card--soft reveal" style="--delay: 140ms;" data-group="pawpal" data-caption="PAWPAL — Individual Flavor Cans (Cá hồi · Ức gà · Cá ngừ · Thịt bò)">
+              <img src="assets/pawpal-cans.jpg" alt="Floating PAWPAL cat food cans in four pastel flavor colors" loading="lazy">
+              <span class="mockup-cap">Individual Flavor Cans</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- ============================================================
+         PROJECT 03: NÊN MỘT TRONG CHA (Pages 8–9)
+         ============================================================ -->
+    <article class="project project--fallcamp" id="fallcamp">
+      <div class="project-body project-body--white">
+        <div class="container">
+          <div class="project-title-row reveal">
+            <div class="pill-row">
+              <span class="project-pill project-pill--yellow" data-i18n="p3_pill">03 · BRAND IDENTITY</span>
+              <span class="award-pill" data-i18n="p3_award">★ First Prize – Logo Design 2024</span>
+            </div>
+            <h2 class="fallcamp-display-title">NÊN MỘT TRONG CHA</h2>
+            <p class="project-subtitle project-subtitle--ink" data-i18n="p3_sub">Brand Identity - Fallcamp</p>
+          </div>
+
+          <div class="meta-grid reveal">
+            <div class="meta-block">
+              <h3 class="meta-heading meta-heading--ink" data-i18n="lbl_intro">INTRODUCTION</h3>
+              <p data-i18n="p3_intro">
+                A fall camp for Christian youth, centered around the theme “NÊN MỘT TRONG CHA”, aiming to strengthen connections with one another, the community, and God.
+              </p>
+            </div>
+            <div class="meta-block">
+              <h3 class="meta-heading meta-heading--ink" data-i18n="lbl_brief">BRIEF</h3>
+              <p data-i18n="p3_brief">
+                The logo combines three key elements: a plus sign (+), a human, and the sun. The sun represents walking in the light, just as Jesus Christ is in the light. The plus sign symbolizes fellowship, while the human figure represents unity — becoming one in the Father.
+              </p>
+            </div>
+            <div class="meta-block meta-block--side">
+              <h3 class="meta-heading meta-heading--ink" data-i18n="lbl_role">ROLE</h3>
+              <ul class="role-list">
+                <li data-i18n="role_group">Group project</li>
+                <li data-i18n="role_church">Church project</li>
+              </ul>
+              <h4 class="palette-label" data-i18n="p3_symbols">SYMBOLISM</h4>
+              <div class="symbol-chips">
+                <span data-i18n="sym_plus">+ Fellowship</span>
+                <span data-i18n="sym_human">Human · Unity</span>
+                <span data-i18n="sym_sun">Sun · Light</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slate Sage Emblem Showcase Banner (Page 8 Bottom) -->
+      <div class="fc-banner">
+        <div class="container fc-banner-grid">
+          <button type="button" class="lightbox-trigger fc-logo-btn reveal" data-group="fallcamp" data-caption="NÊN MỘT TRONG CHA — Horizontal Primary Lockup">
+            <img src="assets/fallcamp-logo-lockup.png" alt="NÊN MỘT TRONG CHA horizontal logo lockup" loading="lazy">
+          </button>
+          <button type="button" class="lightbox-trigger fc-mark-btn reveal" style="--delay: 90ms;" data-group="fallcamp" data-caption="NÊN MỘT TRONG CHA — Emblem Mark (+ · Human · Sun)">
+            <img src="assets/fallcamp-logo-mark.png" alt="NÊN MỘT TRONG CHA emblem combining plus sign, human figure, and sun" loading="lazy">
+          </button>
+        </div>
+      </div>
+
+      <!-- Identity Applications Gallery (Page 9) -->
+      <div class="fc-showcase">
+        <div class="container">
+          <div class="showcase-head showcase-head--dark reveal">
+            <span class="showcase-tag showcase-tag--navy" data-i18n="p3_apps_tag">EVENT IDENTITY SYSTEM · TRẠI THU 2024</span>
+            <p class="showcase-hint showcase-hint--dark" data-i18n="lbl_zoom_hint">Click any mockup to inspect full size</p>
+          </div>
+
+          <div class="fc-grid">
+            <!-- Hero full-width event backdrop -->
+            <button type="button" class="lightbox-trigger mockup-card fc-grid--wide reveal" data-group="fallcamp" data-caption="TRẠI THU 2024 — Main Stage Backdrop (HTTL Đà Lạt · I Giăng 1:7)">
+              <img src="assets/fallcamp-backdrop.png" alt="Main stage event backdrop for Trại Thu 2024 Nên Một Trong Cha at HTTL Đà Lạt" loading="lazy">
+              <span class="mockup-cap">Event Backdrop · I Giăng 1:7</span>
+            </button>
+
+            <!-- Lanyards pair -->
+            <button type="button" class="lightbox-trigger mockup-card reveal" style="--delay: 70ms;" data-group="fallcamp" data-caption="NÊN MỘT TRONG CHA — Participant Lanyard Badge (Huỳnh Bảo Hân)">
+              <img src="assets/fallcamp-lanyard-han.jpg" alt="Participant lanyard badge for Huỳnh Bảo Hân Nhóm 01" loading="lazy">
+              <span class="mockup-cap">Participant Badge</span>
+            </button>
+
+            <button type="button" class="lightbox-trigger mockup-card reveal" style="--delay: 120ms;" data-group="fallcamp" data-caption="NÊN MỘT TRONG CHA — Organizer Lanyard Badge (Phan Thanh Bảo)">
+              <img src="assets/fallcamp-lanyard-bao.jpg" alt="Organizer lanyard badge for Phan Thanh Bảo Nhóm 01" loading="lazy">
+              <span class="mockup-cap">Organizer Badge</span>
+            </button>
+
+            <!-- Map + Booklet triptych -->
+            <button type="button" class="lightbox-trigger mockup-card fc-grid--third fc-map-card reveal" style="--delay: 150ms;" data-group="fallcamp" data-caption="NÊN MỘT TRONG CHA — 5-Station Fellowship Game Map">
+              <img src="assets/fallcamp-map.jpg" alt="Colorful camp game station map with 5 fellowship stations" loading="lazy">
+              <span class="mockup-cap">5-Station Game Map</span>
+            </button>
+
+            <button type="button" class="lightbox-trigger mockup-card fc-grid--third reveal" style="--delay: 200ms;" data-group="fallcamp" data-caption="NÊN MỘT TRONG CHA — Event Booklet Cover">
+              <img src="assets/fallcamp-booklet-cover.jpg" alt="Fallcamp event booklet cover mockup on yellow patterned background" loading="lazy">
+              <span class="mockup-cap">Booklet Cover</span>
+            </button>
+
+            <button type="button" class="lightbox-trigger mockup-card fc-grid--third reveal" style="--delay: 250ms;" data-group="fallcamp" data-caption="NÊN MỘT TRONG CHA — Camp Schedule & Program Spread">
+              <img src="assets/fallcamp-booklet-spread.jpg" alt="Fallcamp event schedule table printed inside booklet" loading="lazy">
+              <span class="mockup-cap">Program Schedule</span>
+            </button>
+          </div>
+
+          <!-- Interactive 3D Flipbook Reader: Sổ Trại 2024 (72 Pages) -->
+          <div class="booklet-section reveal" id="camp-booklet">
+            <div class="booklet-header">
+              <div class="booklet-title-group">
+                <span class="showcase-tag showcase-tag--navy" data-i18n="p3_booklet_tag">INTERACTIVE CAMP BOOKLET · 72 PAGES</span>
+                <h3 class="booklet-title" data-i18n="p3_booklet_title">Sổ Trại Thu 2024 — Nên Một Trong Cha</h3>
+                <p class="booklet-desc" data-i18n="p3_booklet_desc">
+                  Click the page corners, drag/swipe, or pick a chapter below to flip through and read the complete 72-page camp handbook.
+                </p>
+              </div>
+              <div class="booklet-actions">
+                <button type="button" class="booklet-tool-btn" id="bookZoomBtn" aria-pressed="false" title="Zoom to read">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <path d="m21 21-4.3-4.3M11 8v6M8 11h6"></path>
+                  </svg>
+                  <span data-i18n="book_zoom">Zoom</span>
+                </button>
+                <button type="button" class="booklet-tool-btn" id="bookRotateBtn" aria-pressed="false" title="Rotate 90° for landscape pages">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"></path>
+                    <path d="M21 3v5h-5"></path>
+                  </svg>
+                  <span data-i18n="book_rotate">Rotate 90°</span>
+                </button>
+                <button type="button" class="booklet-tool-btn booklet-tool-btn--primary" id="bookFullscreenBtn" aria-pressed="false">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path>
+                  </svg>
+                  <span data-i18n="book_fullscreen">Fullscreen</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Chapter Quick-Jump Pills -->
+            <div class="booklet-chapters" role="tablist" aria-label="Booklet chapters">
+              <button type="button" class="chapter-pill is-active" data-book-page="1" data-i18n="ch_cover">Cover</button>
+              <button type="button" class="chapter-pill" data-book-page="5" data-i18n="ch_rules">Rules</button>
+              <button type="button" class="chapter-pill" data-book-page="6" data-i18n="ch_toc">Contents</button>
+              <button type="button" class="chapter-pill" data-book-page="7" data-i18n="ch_songs">Worship Songs</button>
+              <button type="button" class="chapter-pill" data-book-page="35" data-i18n="ch_devotion">Devotions</button>
+              <button type="button" class="chapter-pill" data-book-page="42" data-i18n="ch_notes">Study Notes</button>
+              <button type="button" class="chapter-pill" data-book-page="65" data-i18n="ch_covenant">Prayer &amp; Covenant</button>
+              <button type="button" class="chapter-pill" data-book-page="69" data-i18n="ch_quiz">Personality Chart</button>
+              <button type="button" class="chapter-pill" data-book-page="70" data-i18n="ch_hotline">Hotline</button>
+              <button type="button" class="chapter-pill" data-book-page="72" data-i18n="ch_schedule">Schedule</button>
+            </div>
+
+            <!-- Flipbook Stage -->
+            <div class="flipbook-shell" id="flipbookShell" tabindex="0" aria-label="Interactive Sổ Trại 2024 flipbook reader">
+              <button type="button" class="flipbook-fs-close" id="bookFsClose" aria-label="Exit fullscreen reader" hidden>
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+                  <path d="M18 6 6 18M6 6l12 12"></path>
+                </svg>
+              </button>
+
+              <div class="flipbook-viewport" id="flipbookViewport">
+                <div class="flipbook-stage is-cover-front" id="flipbookStage">
+                  <!-- Left Page Slot -->
+                  <div class="book-slot book-slot--left" id="bookLeftSlot">
+                    <img id="bookLeftImg" src="" alt="" draggable="false">
+                    <div class="book-gutter-shadow book-gutter-shadow--left" aria-hidden="true"></div>
+                    <button type="button" class="book-hit book-hit--prev" id="bookHitPrev" aria-label="Previous page">
+                      <span class="page-corner-hint" aria-hidden="true">‹</span>
+                    </button>
+                  </div>
+
+                  <!-- Center Spine -->
+                  <div class="book-spine" aria-hidden="true"></div>
+
+                  <!-- Right Page Slot -->
+                  <div class="book-slot book-slot--right" id="bookRightSlot">
+                    <img id="bookRightImg" src="assets/booklet/page-01.jpg" alt="Sổ Trại 2024 — Trang 1" draggable="false">
+                    <div class="book-gutter-shadow book-gutter-shadow--right" aria-hidden="true"></div>
+                    <button type="button" class="book-hit book-hit--next" id="bookHitNext" aria-label="Next page">
+                      <span class="page-corner-hint" aria-hidden="true">›</span>
+                    </button>
+                  </div>
+
+                  <!-- Dynamic 3D Animated Turning Sheet -->
+                  <div class="flip-sheet" id="flipSheet" aria-hidden="true">
+                    <div class="flip-face flip-face--front">
+                      <img id="flipFrontImg" src="" alt="" draggable="false">
+                      <div class="flip-shade"></div>
+                    </div>
+                    <div class="flip-face flip-face--back">
+                      <img id="flipBackImg" src="" alt="" draggable="false">
+                      <div class="flip-shade"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Bottom Controls Bar -->
+              <div class="flipbook-controls">
+                <button type="button" class="flip-nav-btn" id="bookPrevBtn" aria-label="Previous page">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m15 18-6-6 6-6"></path>
+                  </svg>
+                  <span data-i18n="book_prev">Prev</span>
+                </button>
+
+                <div class="flip-scrubber">
+                  <span class="flip-page-indicator" id="bookPageLabel">Cover · 1 / 72</span>
+                  <input type="range" id="bookRange" min="1" max="72" value="1" aria-label="Jump to booklet page">
+                </div>
+
+                <button type="button" class="flip-nav-btn" id="bookNextBtn" aria-label="Next page">
+                  <span data-i18n="book_next">Next</span>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m9 18 6-6-6-6"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- ============================================================
+         PROJECT 04: PIXELZ COMPANY
+         ============================================================ -->
+    <article class="project project--pixelz" id="pixelz">
+      <div class="project-body project-body--white pixelz-header-band">
+        <div class="container">
+          <div class="project-title-row reveal">
+            <span class="project-pill project-pill--pixelz" data-i18n="p4_pill">04 · BRAND IDENTITY</span>
+            <h2 class="pixelz-display-title">PIXEL<span class="pixelz-accent">Z</span></h2>
+            <p class="project-subtitle project-subtitle--pixelz" data-i18n="p4_sub">Brand Identity - Pixelz Company</p>
+          </div>
+
+          <div class="meta-grid reveal">
+            <div class="meta-block">
+              <h3 class="meta-heading meta-heading--pixelz" data-i18n="lbl_intro">INTRODUCTION</h3>
+              <p data-i18n="p4_intro">
+                PIXELZ is a creative company specializing in image and video post-production, as well as AI-powered content solutions for e-commerce businesses. Founded in 2011 in Denmark, the company also has a presence in Vietnam.
+              </p>
+            </div>
+            <div class="meta-block">
+              <h3 class="meta-heading meta-heading--pixelz" data-i18n="lbl_brief">BRIEF</h3>
+              <p data-i18n="p4_brief">
+                The letter “P” is customized by combining an arrow, symbolizing growth and progress, with a camera, representing the company's core service. The modern, bold sans-serif typography conveys stability, professionalism, and a forward-thinking vision for sustainable solutions.
+              </p>
+            </div>
+            <div class="meta-block meta-block--side">
+              <h3 class="meta-heading meta-heading--pixelz" data-i18n="lbl_role">ROLE</h3>
+              <ul class="role-list">
+                <li data-i18n="role_individual">Individual project</li>
+                <li data-i18n="role_student">Student project</li>
+              </ul>
+              <h4 class="palette-label" data-i18n="lbl_palette">PALETTE</h4>
+              <div class="swatch-row">
+                <button type="button" class="swatch" style="--sw: #6666FF;" data-copy="#6666FF" title="Copy #6666FF"><span>#6666FF</span></button>
+                <button type="button" class="swatch" style="--sw: #B8BAFF;" data-copy="#B8BAFF" title="Copy #B8BAFF"><span>#B8BAFF</span></button>
+                <button type="button" class="swatch" style="--sw: #C9E8FF;" data-copy="#C9E8FF" title="Copy #C9E8FF"><span>#C9E8FF</span></button>
+                <button type="button" class="swatch" style="--sw: #0C0C16;" data-copy="#0C0C16" title="Copy #0C0C16"><span>#0C0C16</span></button>
+                <button type="button" class="swatch" style="--sw: #B9F0D7;" data-copy="#B9F0D7" title="Copy #B9F0D7"><span>#B9F0D7</span></button>
+                <button type="button" class="swatch swatch--light" style="--sw: #FFFFFF;" data-copy="#FFFFFF" title="Copy #FFFFFF"><span>#FFFFFF</span></button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3-Column Logo Idea, Wordmark & Color System -->
+          <div class="process-grid">
+            <figure class="process-card reveal" style="--delay: 40ms;">
+              <figcaption class="process-label process-label--pixelz" data-i18n="p4_idea">LOGO IDEA</figcaption>
+              <button type="button" class="lightbox-trigger process-img-box process-img-box--clean" data-group="pixelz" data-caption="PIXELZ — Logo Idea (P + Arrow + Camera = Monogram)">
+                <img src="assets/pixelz-logo-idea.jpg" alt="PIXELZ logo construction combining letter P, arrow, and camera" loading="lazy">
+              </button>
+            </figure>
+
+            <figure class="process-card reveal" style="--delay: 110ms;">
+              <figcaption class="process-label process-label--pixelz" data-i18n="p4_wordmark">WORDMARK</figcaption>
+              <button type="button" class="lightbox-trigger process-img-box process-img-box--clean" data-group="pixelz" data-caption="PIXELZ — Primary Typography Wordmark">
+                <img src="assets/pixelz-logo-wordmark.jpg" alt="PIXELZ bold sans-serif wordmark with custom slate blue P monogram" loading="lazy">
+              </button>
+            </figure>
+
+            <figure class="process-card reveal" style="--delay: 180ms;">
+              <figcaption class="process-label process-label--pixelz" data-i18n="p4_color_sys">COLOR SYSTEM</figcaption>
+              <button type="button" class="lightbox-trigger process-img-box process-img-box--clean" data-group="pixelz" data-caption="PIXELZ — Brand Color System">
+                <img src="assets/pixelz-color-system.jpg" alt="PIXELZ official color palette: Medium Slate Blue, Periwinkle, Columbia Blue, Rich Black, Celadon, White" loading="lazy">
+              </button>
+            </figure>
+          </div>
+        </div>
+      </div>
+
+      <!-- Rich Black Monogram Showcase Banner -->
+      <div class="px-banner">
+        <div class="container px-banner-grid">
+          <button type="button" class="lightbox-trigger px-mark-btn reveal" data-group="pixelz" data-caption="PIXELZ — Monogram Mark on Rich Black (#090D19)">
+            <img src="assets/pixelz-logo-mark.jpg" alt="PIXELZ white and slate blue P monogram on dark rich black background" loading="lazy">
+          </button>
+          <div class="px-banner-copy reveal" style="--delay: 90ms;">
+            <span class="px-banner-kicker" data-i18n="p4_kicker">DENMARK · VIETNAM · EST. 2011</span>
+            <p class="px-banner-tagline">Precision In<br>Every Pixel</p>
+            <p class="px-banner-note" data-i18n="p4_note">Image &amp; video post-production · AI-powered content solutions for e-commerce</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Brand Applications Showcase -->
+      <div class="px-showcase">
+        <div class="container">
+          <div class="showcase-head showcase-head--dark reveal">
+            <span class="showcase-tag showcase-tag--pixelz" data-i18n="p4_apps_tag">BRAND APPLICATIONS · PIXELZ</span>
+            <p class="showcase-hint showcase-hint--dark" data-i18n="lbl_zoom_hint">Click any mockup to inspect full size</p>
+          </div>
+
+          <div class="px-bento">
+            <button type="button" class="lightbox-trigger mockup-card px-bento--wide reveal" data-group="pixelz" data-caption="PIXELZ — Brand Stationery Suite (Letterhead, Folder & Business Cards)">
+              <img src="assets/pixelz-branding-mockup.jpg" alt="PIXELZ branding identity stationery mockup with letterhead, folder, and business cards" loading="lazy">
+              <span class="mockup-cap">Stationery Suite</span>
+            </button>
+
+            <button type="button" class="lightbox-trigger mockup-card px-bento--tall reveal" style="--delay: 70ms;" data-group="pixelz" data-caption="PIXELZ — Outdoor City Lightbox Poster (Precision In Every Pixel)">
+              <img src="assets/pixelz-city-lightbox.jpg" alt="PIXELZ outdoor city lightbox mockup displaying Precision In Every Pixel campaign" loading="lazy">
+              <span class="mockup-cap">City Lightbox</span>
+            </button>
+
+            <button type="button" class="lightbox-trigger mockup-card px-bento--half reveal" style="--delay: 120ms;" data-group="pixelz" data-caption="PIXELZ — Business Cards (Front & Back)">
+              <img src="assets/pixelz-business-card.jpg" alt="PIXELZ front and back business card mockup for Huỳnh Bảo Hân" loading="lazy">
+              <span class="mockup-cap">Business Cards</span>
+            </button>
+
+            <button type="button" class="lightbox-trigger mockup-card px-bento--half reveal" style="--delay: 170ms;" data-group="pixelz" data-caption="PIXELZ — Staff ID Badges & Lanyards">
+              <img src="assets/pixelz-id-card.jpg" alt="PIXELZ blue and black staff ID badges with lanyards mockup" loading="lazy">
+              <span class="mockup-cap">ID Badges &amp; Lanyards</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Wavy paper transition to Matcha Lime -->
+    <div class="wave-divider wave-divider--to-lime" aria-hidden="true">
+      <svg viewBox="0 0 1440 72" preserveAspectRatio="none">
+        <path d="M0,26 C180,68 360,4 540,38 C720,70 900,8 1080,36 C1260,62 1350,18 1440,34 L1440,72 L0,72 Z" fill="#A3C14A"></path>
+      </svg>
+    </div>
+
+    <!-- ============================================================
+         SECTION 7: CONTACT ME (Page 10)
+         ============================================================ -->
+    <section class="contact" id="contact">
+      <img src="assets/doodle-white-flower.png" alt="" class="doodle doodle-contact-flower float-slow" aria-hidden="true">
+      <img src="assets/doodle-orange-asterisk.png" alt="" class="doodle doodle-contact-asterisk float-slow-reverse" aria-hidden="true">
+      <img src="assets/star-yellow.png" alt="" class="doodle doodle-contact-star float-slow" aria-hidden="true">
+
+      <div class="container contact-container">
+        <div class="contact-heading reveal">
+          <h2 class="sr-only">Contact Me!</h2>
+          <img src="assets/title-contact.png" alt="CONTACT Me!" class="title-contact-img">
+        </div>
+
+        <ul class="contact-list reveal" style="--delay: 100ms;">
+          <li class="contact-row">
+            <div class="contact-info">
+              <span class="contact-label" data-i18n="c_email">Email Address</span>
+              <a href="mailto:hbhan193@gmail.com" class="contact-value">hbhan193@gmail.com</a>
+            </div>
+            <button type="button" class="copy-btn" data-copy="hbhan193@gmail.com" aria-label="Copy email address">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+              <span data-i18n="btn_copy">Copy</span>
+            </button>
+          </li>
+
+          <li class="contact-row">
+            <div class="contact-info">
+              <span class="contact-label" data-i18n="c_phone">Phone Number</span>
+              <a href="tel:0945810559" class="contact-value">0945-810-559</a>
+            </div>
+            <button type="button" class="copy-btn" data-copy="0945-810-559" aria-label="Copy phone number">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+              <span data-i18n="btn_copy">Copy</span>
+            </button>
+          </li>
+
+          <li class="contact-row">
+            <div class="contact-info">
+              <span class="contact-label" data-i18n="c_social">Social Media</span>
+              <a href="https://www.instagram.com/i.mhanjoy_/" target="_blank" rel="noopener noreferrer" class="contact-value">@i.mhanjoy_</a>
+            </div>
+            <button type="button" class="copy-btn" data-copy="@i.mhanjoy_" aria-label="Copy social handle">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+              <span data-i18n="btn_copy">Copy</span>
+            </button>
+          </li>
+        </ul>
+
+        <footer class="site-footer">
+          <p>© 2026 Huỳnh Bảo Hân (HanJoy) · Digital Arts · VKU</p>
+          <a href="#top" class="back-top" data-i18n="btn_top">Back to top ↑</a>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- Fullscreen Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxCaption" hidden>
+    <div class="lightbox-backdrop" data-close-lightbox></div>
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close preview">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+          <path d="M18 6 6 18M6 6l12 12"></path>
+        </svg>
+      </button>
+
+      <button type="button" class="lightbox-nav lightbox-nav--prev" id="lightboxPrev" aria-label="Previous image">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="m15 18-6-6 6-6"></path>
+        </svg>
+      </button>
+
+      <figure class="lightbox-figure">
+        <div class="lightbox-img-wrap">
+          <img id="lightboxImg" src="" alt="">
+        </div>
+        <figcaption class="lightbox-meta">
+          <span id="lightboxCaption"></span>
+          <span id="lightboxCount" class="lightbox-count"></span>
+        </figcaption>
+      </figure>
+
+      <button type="button" class="lightbox-nav lightbox-nav--next" id="lightboxNext" aria-label="Next image">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="m9 18 6-6-6-6"></path>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Copy Confirmation Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
